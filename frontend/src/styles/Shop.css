@@ -1,0 +1,65 @@
+.shop { max-width: 1200px; margin: auto; padding: 0 24px 80px; }
+.shop__hero {
+  background: linear-gradient(135deg, #1a0f22, #0f0a18);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 80px 60px;
+  margin: 32px 0;
+  text-align: center;
+  position: relative; overflow: hidden;
+}
+.shop__hero::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: radial-gradient(ellipse at 50% 0%, rgba(232,121,160,0.15) 0%, transparent 70%);
+}
+.shop__hero-inner { position: relative; }
+.shop__hero h1 {
+  font-size: clamp(36px, 5vw, 64px);
+  font-weight: 300; color: var(--text);
+  margin-bottom: 12px; letter-spacing: -0.5px;
+}
+.shop__hero p { color: var(--text-2); font-size: 16px; }
+
+.shop__filters {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 12px; margin-bottom: 32px;
+}
+.shop__categories { display: flex; flex-wrap: wrap; gap: 8px; }
+.cat-btn {
+  background: var(--surface); border: 1px solid var(--border);
+  color: var(--text-2); padding: 7px 16px;
+  border-radius: 20px; font-size: 13px;
+  transition: all 0.2s;
+}
+.cat-btn:hover, .cat-btn.active {
+  background: var(--accent); border-color: var(--accent);
+  color: #fff;
+}
+.shop__sort select {
+  width: auto; padding: 7px 14px;
+  font-size: 13px; border-radius: 20px;
+}
+.shop__search-info {
+  margin-bottom: 20px; color: var(--text-2); font-size: 14px;
+  display: flex; align-items: center; gap: 12px;
+}
+.shop__search-info button {
+  background: none; color: var(--text-3);
+  font-size: 12px; border: 1px solid var(--border);
+  padding: 3px 8px; border-radius: 6px;
+}
+.shop__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 24px;
+}
+.shop__loading, .shop__empty {
+  text-align: center; padding: 80px; color: var(--text-2);
+}
+.shop__trust {
+  display: flex; justify-content: center; flex-wrap: wrap; gap: 32px;
+  margin-top: 64px; padding-top: 40px;
+  border-top: 1px solid var(--border);
+}
+.trust-item { color: var(--text-2); font-size: 13px; }

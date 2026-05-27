@@ -1,0 +1,46 @@
+.age-gate {
+  position: fixed; inset: 0; z-index: 9999;
+  background: radial-gradient(ellipse at center, #1a0f22 0%, #0a060d 100%);
+  display: flex; align-items: center; justify-content: center;
+  padding: 24px;
+}
+.age-gate__box {
+  max-width: 480px; width: 100%;
+  text-align: center; padding: 56px 40px;
+  border: 1px solid #3d2850;
+  border-radius: 24px;
+  background: rgba(255,255,255,0.03);
+  backdrop-filter: blur(12px);
+}
+.age-gate__logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 28px; letter-spacing: 4px;
+  color: #e879a0; margin-bottom: 32px;
+}
+.age-gate__title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 42px; font-weight: 300;
+  margin-bottom: 16px; color: #f0eaf4;
+}
+.age-gate__sub {
+  color: #a89bb5; font-size: 14px; line-height: 1.7;
+  margin-bottom: 40px;
+}
+.age-gate__actions { display: flex; flex-direction: column; gap: 12px; margin-bottom: 24px; }
+.age-gate__enter {
+  background: linear-gradient(135deg, #e879a0, #a855f7);
+  color: #fff; padding: 16px 32px;
+  border-radius: 50px; font-size: 15px; font-weight: 500;
+  transition: opacity 0.2s, transform 0.2s;
+}
+.age-gate__enter:hover { opacity: 0.9; transform: translateY(-1px); }
+.age-gate__leave {
+  background: transparent; border: 1px solid #3d2850;
+  color: #6b5f78; padding: 12px 32px;
+  border-radius: 50px; font-size: 14px;
+  transition: border-color 0.2s;
+}
+.age-gate__leave:hover { border-color: #6b5f78; color: #a89bb5; }
+.age-gate__legal { font-size: 11px; color: #6b5f78; }
+.age-gate__legal a { color: #a89bb5; text-decoration: underline; }
+.age-gate__sorry { color: #e879a0; font-size: 18px; padding: 40px; }
